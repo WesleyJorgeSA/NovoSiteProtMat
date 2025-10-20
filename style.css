@@ -13,6 +13,10 @@ header {
     justify-content: space-between;
     align-items: center;
     box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
 }
 
 #logo1 img {
@@ -20,6 +24,9 @@ header {
 }
 
 #menu ul{
+    font-family: "Questrial", Sans-serif;
+    font-size: 16px;
+    font-weight: 500;
     display: flex;
     list-style-type: none;
 }
@@ -78,7 +85,61 @@ header {
 
 /*main*/
 /* Estilos para o conteúdo principal */
+.banner img {
+    width: 100%;
+    height: auto; 
+    display: block;
+}
 
+.caixa-texto-inovador {
+    background-color: #26a69a; /* Cor verde-água similar à sua imagem */
+    color: #ffffff; /* Cor do texto branco */
+    padding: 30px 50px; /* Espaçamento interno (topo/base e laterais) */
+    
+    /* Propriedades para as bordas arredondadas (somente nas de cima) */
+    border-top-left-radius: 20px; /* Canto superior esquerdo */
+    border-top-right-radius: 20px; /* Canto superior direito */
+    
+    /* Para a caixa ficar sobreposta à imagem e ter o efeito de "recorte" */
+    margin-top: -50px; /* Puxa a caixa para cima, sobrepondo a imagem */
+    position: relative; /* Necessário para o z-index funcionar, se for preciso */
+    z-index: 10; /* Garante que ela fique acima da imagem */
+}   
+.CaixaTextoInovador {
+background-color: #26a69a;
+}
+
+.PrimeiroTitulo {
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 2.5rem 0;
+    text-align: center; 
+    margin: 3.125rem 0 3.125rem 0;
+}
+
+.PrimeiroTitulo h1 {
+    font-family: "Roboto", Sans-serif;
+    font-weight: 600;
+    color: #494F52;
+}
+
+.download {
+    background-color: #26a69a;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: 20px;
+    transition: background-color 0.3s;
+}
+.download:hover {
+    background-color: #2bbbad;
+    transform: scale(1.05);
+}
 /*main*/
 
 /*footer*/
