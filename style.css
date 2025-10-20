@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/*header*/
+/* Estilos para o cabeçalho */
+header {
+    background-color: #ffffff;
+    color: #ffffff;
+    padding: 20px;
+    display: flex; 
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+#logo1 img {
+    height: 3.75rem; 
+}
+
+#menu ul{
+    display: flex;
+    list-style-type: none;
+}
+
+#menu li {
+    margin-right: 20px;
+}
+
+#menu li a {
+    color: #030303;
+    text-decoration: none;
+    font-size: 18px;
+    transition: color 0.3s;
+}
+
+#menu li a:hover {
+    color: #2bbbad;
+}
+
+
+.social-icons { 
+    display: flex; 
+    
+}
+
+.social-icons a {
+    color: #ffffff; 
+    font-size: 24px; 
+    margin-left: 15px; 
+    text-decoration: none; 
+    transition: color 0.3s;
+}
+
+.social-icons a:hover {
+    color: #e8491d;
+}
+
+.social-icons a {
+    text-decoration: none;
+    color: #ffffff; 
+    font-size: 20px; 
+    margin-left: 10px; 
+    
+    
+    background-color: #26a69a; 
+    padding: 10px;
+    border-radius: 5px;
+    
+    transition: background-color 0.3s;
+}
+
+.social-icons a:hover {
+    background-color: #2bbbad; 
+}
+/*header*/
+
+/*main*/
+/* Estilos para o conteúdo principal */
+
+/*main*/
+
+/*footer*/
+/* Estilos para o rodapé */
+
+/*footer*/
